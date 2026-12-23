@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>林知夏与沈屿安的婚礼请柬</title>
+  <meta name="description" content="婚礼请柬演示：2027年5月16日，杭州西湖畔（虚构示例）。">
+  <meta itemprop="name" content="林知夏与沈屿安的婚礼请柬">
+  <meta itemprop="description" content="婚礼请柬演示：2027年5月16日，杭州西湖畔（虚构示例）。">
+  <meta itemprop="image" content="https://79059038.github.io/wedding-invitation-demo/assets/cover.jpg">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://79059038.github.io/wedding-invitation-demo/">
+  <meta property="og:title" content="林知夏与沈屿安的婚礼请柬">
+  <meta property="og:description" content="婚礼请柬演示：2027年5月16日，杭州西湖畔（虚构示例）。">
+  <meta property="og:image" content="https://79059038.github.io/wedding-invitation-demo/assets/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="林知夏与沈屿安的婚礼请柬">
+  <meta name="twitter:description" content="婚礼请柬演示：2027年5月16日，杭州西湖畔（虚构示例）。">
+  <meta name="twitter:image" content="https://79059038.github.io/wedding-invitation-demo/assets/cover.jpg">
+  <link rel="image_src" href="assets/cover.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238d5a55'/%3E%3Ccircle cx='25' cy='32' r='11' fill='none' stroke='%23fbf4ee' stroke-width='3'/%3E%3Ccircle cx='39' cy='32' r='11' fill='none' stroke='%23ecd2cb' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://miaoda.feishu.cn">
+  <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Noto+Serif+SC:wght@400;500;600&amp;display=swap">
+  <style>
+    :root {
+      --paper: #fbf4ee;
+      --paper-warm: #fff9f5;
+      --paper-deep: #f3e3dc;
+      --blush: #ecd2cb;
+      --rose: #b77d76;
+      --rose-deep: #8d5a55;
+      --ink: #4c3b37;
+      --text: #624d48;
+      --muted: #8a716b;
+      --line: rgba(141, 90, 85, .22);
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: #e7d4cf;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Serif SC", "Songti SC", "STSong", serif;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+      background:
+        radial-gradient(circle at 18% 0%, rgba(255, 248, 244, .95), transparent 42%),
+        radial-gradient(circle at 88% 28%, rgba(236, 210, 203, .72), transparent 38%),
+        #e7d4cf;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      pointer-events: none;
+      opacity: .045;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button, a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .sheet {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      overflow: hidden;
+      background: var(--paper);
+      min-height: 100vh;
+      box-shadow: 0 24px 80px rgba(76, 59, 55, .18);
+    }
+
+    @media (min-width: 768px) {
+      body { padding: 32px 0; }
+      .sheet {
+        min-height: calc(100vh - 64px);
+        border-radius: 28px;
+      }
+    }
+
+    .hero {
+      position: relative;
+      display: flex;
+      min-height: 100svh;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 30px 26px 32px;
+      color: #fff;
+      isolation: isolate;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        rgba(54, 35, 32, .36) 0%,
+        rgba(54, 35, 32, 0) 28%,
+        rgba(54, 35, 32, .08) 50%,
+        rgba(54, 35, 32, .74) 100%
+      );
+    }
+
+    .hero-top {
+      text-align: center;
+      font-size: 14px;
+      letter-spacing: .38em;
+      text-indent: .38em;
+      opacity: .94;
+    }
+
+    .hero-bottom { text-align: center; }
+
+    .hero-names {
+      margin: 0 0 14px;
+      font-family: "Cormorant Garamond", "Noto Serif SC", serif;
+      font-size: clamp(42px, 12vw, 58px);
+      font-weight: 500;
+      line-height: 1.08;
+      text-shadow: 0 2px 20px rgba(0, 0, 0, .2);
+    }
+
+    .hero-names .amp {
+      margin: 0 .1em;
+      font-style: italic;
+      font-size: .72em;
+      opacity: .92;
+    }
+
+    .hero-date {
+      margin: 8px 0 4px;
+      font-family: "Cormorant Garamond", "Noto Serif SC", serif;
+      font-size: 22px;
+      letter-spacing: .18em;
+    }
+
+    .hero-place {
+      margin: 0;
+      font-size: 13px;
+      letter-spacing: .22em;
+      opacity: .9;
+    }
+
+    .scroll-hint {
+      display: flex;
+      min-height: 44px;
+      margin: 24px auto 0;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      background: none;
+      color: #fff;
+      font: inherit;
+      font-size: 12px;
+      letter-spacing: .28em;
+      cursor: pointer;
+    }
+
+    .scroll-hint .line {
+      width: 1px;
+      height: 32px;
+      background: linear-gradient(#fff, transparent);
+      animation: drift 1.8s ease-in-out infinite;
+    }
+
+    @keyframes drift {
+      0%, 100% { transform: scaleY(.55); transform-origin: top; opacity: .55; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+
+    .section {
+      padding: 72px 30px;
+    }
+
+    .section--warm { background: var(--paper-warm); }
+    .section--deep { background: var(--paper-deep); }
+
+    .heading {
+      margin-bottom: 38px;
+      text-align: center;
+    }
+
+    .heading h2 {
+      margin: 0 0 8px;
+      font-size: 25px;
+      font-weight: 500;
+      letter-spacing: .16em;
+    }
+
+    .heading .en {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 16px;
+      font-style: italic;
+      color: var(--rose);
+      letter-spacing: .06em;
+    }
+
+    .heading .mark {
+      width: 46px;
+      height: 1px;
+      margin: 18px auto 0;
+      background: linear-gradient(90deg, transparent, var(--rose), transparent);
+    }
+
+    .invitation {
+      text-align: center;
+      background: linear-gradient(180deg, var(--paper), var(--paper-warm));
+    }
+
+    .invitation .lead {
+      margin: 0 0 18px;
+      font-size: 18px;
+      line-height: 2.05;
+      color: var(--ink);
+    }
+
+    .invitation p {
+      margin: 0 0 14px;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .invitation .sign {
+      margin-top: 28px;
+      color: var(--rose-deep);
+      letter-spacing: .14em;
+    }
+
+    .count-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .count-item {
+      padding: 16px 4px 13px;
+      text-align: center;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, .56);
+    }
+
+    .count-num {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 30px;
+      line-height: 1;
+      color: var(--rose-deep);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .count-label {
+      margin-top: 8px;
+      font-size: 12px;
+      letter-spacing: .18em;
+      color: var(--muted);
+    }
+
+    .count-note {
+      margin: 22px 0 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .story-list {
+      display: grid;
+      gap: 28px;
+    }
+
+    .story-item {
+      display: grid;
+      grid-template-columns: 62px 20px 1fr;
+      column-gap: 12px;
+      align-items: start;
+    }
+
+    .story-time {
+      padding-top: 3px;
+      text-align: right;
+      font-family: "Cormorant Garamond", "Noto Serif SC", serif;
+      font-size: 15px;
+      color: var(--rose-deep);
+    }
+
+    .story-axis {
+      position: relative;
+      justify-self: center;
+      width: 1px;
+      min-height: 76px;
+      height: 100%;
+      background: var(--line);
+    }
+
+    .story-item:last-child .story-axis {
+      background: linear-gradient(var(--line), transparent);
+    }
+
+    .story-dot {
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--rose);
+      transform: translateX(-50%);
+      box-shadow: 0 0 0 4px var(--paper-warm);
+    }
+
+    .story-card h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: .08em;
+    }
+
+    .story-card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.85;
+      color: var(--muted);
+    }
+
+    .photo-section {
+      padding: 30px 34px 74px;
+      background: var(--paper-warm);
+    }
+
+    .polaroid {
+      margin: 0;
+      padding: 12px 12px 18px;
+      background: #fff;
+      border-radius: 3px;
+      box-shadow: 0 18px 42px rgba(93, 61, 55, .16);
+      transform: rotate(-1.4deg);
+    }
+
+    .polaroid img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+
+    .polaroid figcaption {
+      padding: 16px 4px 4px;
+      text-align: center;
+      font-family: "Cormorant Garamond", "Noto Serif SC", serif;
+      font-size: 16px;
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    .venue-img {
+      overflow: hidden;
+      margin-bottom: 32px;
+      border-radius: 16px;
+      box-shadow: 0 14px 34px rgba(93, 61, 55, .13);
+    }
+
+    .venue-img img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .info-block { margin-bottom: 24px; }
+
+    .info-label {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 7px;
+      font-size: 14px;
+      letter-spacing: .18em;
+      color: var(--rose-deep);
+    }
+
+    .info-label svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .info-text {
+      margin: 0;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .schedule {
+      margin-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+
+    .schedule-row {
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .schedule-time {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 21px;
+      color: var(--rose-deep);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .schedule-name {
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 18px;
+      border: 1px solid var(--rose);
+      border-radius: 999px;
+      font: inherit;
+      font-size: 14px;
+      letter-spacing: .08em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform .18s ease, background .18s ease;
+    }
+
+    .btn:active { transform: translateY(1px); }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--rose-deep);
+      outline-offset: 3px;
+    }
+
+    .btn-primary {
+      background: var(--rose-deep);
+      border-color: var(--rose-deep);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--rose-deep);
+    }
+
+    .btn svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .ending {
+      padding: 82px 30px 70px;
+      text-align: center;
+      background: var(--paper-deep);
+    }
+
+    .ending h2 {
+      margin: 0 0 14px;
+      font-size: 27px;
+      font-weight: 500;
+      letter-spacing: .14em;
+    }
+
+    .ending p {
+      margin: 0 0 26px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .ending .names {
+      font-family: "Cormorant Garamond", "Noto Serif SC", serif;
+      font-size: 22px;
+      color: var(--rose-deep);
+      letter-spacing: .1em;
+    }
+
+    .demo-note {
+      padding: 22px 34px 36px;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.8;
+      color: #a08b85;
+      background: var(--paper-deep);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .8s cubic-bezier(.22, 1, .36, 1), transform .8s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 34px;
+      z-index: 1000;
+      max-width: 80vw;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: rgba(76, 59, 55, .93);
+      color: #fff;
+      font-size: 13px;
+      text-align: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 16px);
+      transition: opacity .25s ease, transform .25s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    @media (max-width: 360px) {
+      .section { padding: 60px 22px; }
+      .photo-section { padding-left: 24px; padding-right: 24px; }
+      .count-num { font-size: 26px; }
+      .story-item { grid-template-columns: 54px 18px 1fr; column-gap: 9px; }
+      .actions { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <section class="hero" id="top">
+      <div class="hero-top">婚礼请柬</div>
+      <img class="hero-img" src="assets/cover.jpg" alt="黄昏花园花拱门下的新人背影">
+      <div class="hero-bottom">
+        <h1 class="hero-names">林知夏<span class="amp">&amp;</span>沈屿安</h1>
+        <p class="hero-date">2027.05.16</p>
+        <p class="hero-place">杭州 · 西湖畔</p>
+        <button class="scroll-hint" type="button" data-scroll-to="invitation">
+          <span>向下滑动</span>
+          <span class="line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section invitation" id="invitation">
+      <div class="reveal">
+        <p class="lead">当风吹过花园，<br>我们决定把往后的日子交给彼此。</p>
+        <p>谨于二〇二七年五月十六日，<br>在杭州举办婚礼，诚挚邀请你见证我们的重要时刻。</p>
+        <p class="sign">知夏 &amp; 屿安 敬邀</p>
+      </div>
+    </section>
+
+    <section class="section section--deep">
+      <div class="heading reveal">
+        <h2>婚礼倒计时</h2>
+        <div class="en">Until we say I do</div>
+        <div class="mark"></div>
+      </div>
+      <div class="count-grid reveal" aria-label="距离婚礼开始的剩余时间">
+        <div class="count-item">
+          <div class="count-num" id="days">--</div>
+          <div class="count-label">天</div>
+        </div>
+        <div class="count-item">
+          <div class="count-num" id="hours">--</div>
+          <div class="count-label">时</div>
+        </div>
+        <div class="count-item">
+          <div class="count-num" id="minutes">--</div>
+          <div class="count-label">分</div>
+        </div>
+        <div class="count-item">
+          <div class="count-num" id="seconds">--</div>
+          <div class="count-label">秒</div>
+        </div>
+      </div>
+      <p class="count-note reveal">仪式开始时间：2027 年 5 月 16 日 16:30</p>
+    </section>
+
+    <section class="section section--warm">
+      <div class="heading reveal">
+        <h2>我们的故事</h2>
+        <div class="en">Our little timeline</div>
+        <div class="mark"></div>
+      </div>
+      <div class="story-list">
+        <article class="story-item reveal">
+          <div class="story-time">2021 秋</div>
+          <div class="story-axis"><span class="story-dot"></span></div>
+          <div class="story-card">
+            <h3>初遇</h3>
+            <p>朋友的生日聚会上，一句轻声的问候，让故事有了开头。</p>
+          </div>
+        </article>
+        <article class="story-item reveal">
+          <div class="story-time">2023 夏</div>
+          <div class="story-axis"><span class="story-dot"></span></div>
+          <div class="story-card">
+            <h3>相恋</h3>
+            <p>一起走过许多条街，也在平凡日常里确认了彼此的重要。</p>
+          </div>
+        </article>
+        <article class="story-item reveal">
+          <div class="story-time">2026 冬</div>
+          <div class="story-axis"><span class="story-dot"></span></div>
+          <div class="story-card">
+            <h3>求婚</h3>
+            <p>在初雪落下的夜晚，把未来问成了一个肯定的答案。</p>
+          </div>
+        </article>
+        <article class="story-item reveal">
+          <div class="story-time">2027 春</div>
+          <div class="story-axis"><span class="story-dot"></span></div>
+          <div class="story-card">
+            <h3>婚礼</h3>
+            <p>这一天，想让一路陪伴我们的你也在场。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="photo-section">
+      <figure class="polaroid reveal">
+        <img src="assets/couple.jpg" alt="窗边相视而笑的新人">
+        <figcaption>爱是漫长日子里，依然愿意相视一笑。</figcaption>
+      </figure>
+    </section>
+
+    <section class="section section--warm">
+      <div class="heading reveal">
+        <h2>婚礼信息</h2>
+        <div class="en">Time &amp; Place</div>
+        <div class="mark"></div>
+      </div>
+
+      <div class="venue-img reveal">
+        <img src="assets/venue.jpg" alt="黄昏柔光中的户外婚礼场地">
+      </div>
+
+      <div class="info-block reveal">
+        <div class="info-label">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+            <path d="M16 3v4M8 3v4M3 10h18"></path>
+          </svg>
+          <span>时间</span>
+        </div>
+        <p class="info-text">2027 年 5 月 16 日，星期日，16:30 仪式开始</p>
+      </div>
+
+      <div class="info-block reveal">
+        <div class="info-label">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"></path>
+            <circle cx="12" cy="10" r="2.5"></circle>
+          </svg>
+          <span>地点</span>
+        </div>
+        <p class="info-text">浙江省杭州市西湖区 · 示例婚礼场地</p>
+      </div>
+
+      <div class="schedule reveal">
+        <div class="schedule-row">
+          <div class="schedule-time">15:30</div>
+          <div class="schedule-name">迎宾合影</div>
+        </div>
+        <div class="schedule-row">
+          <div class="schedule-time">16:30</div>
+          <div class="schedule-name">婚礼仪式</div>
+        </div>
+        <div class="schedule-row">
+          <div class="schedule-time">18:00</div>
+          <div class="schedule-name">晚宴开始</div>
+        </div>
+      </div>
+
+      <div class="actions reveal">
+        <a class="btn btn-primary" target="_blank" rel="noopener noreferrer"
+           href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96%E5%8C%BA%20%E7%A4%BA%E4%BE%8B%E5%A9%9A%E7%A4%BC%E5%9C%BA%E5%9C%B0&callnative=1">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"></path>
+            <circle cx="12" cy="10" r="2.5"></circle>
+          </svg>
+          打开地图
+        </a>
+        <button class="btn btn-secondary" id="copy-address" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+            <path d="M5 15V5a2 2 0 0 1 2-2h10"></path>
+          </svg>
+          复制地址
+        </button>
+      </div>
+    </section>
+
+    <section class="ending">
+      <div class="reveal">
+        <h2>期待与你相见</h2>
+        <p>愿这一天的喜悦，也有你的一份。</p>
+        <div class="names">林知夏 &amp; 沈屿安</div>
+      </div>
+    </section>
+
+    <div class="demo-note">
+      本页面为 AI 生成的演示请柬，姓名、日期、地点与故事均为虚构示例。
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var WEDDING_TIME = new Date('2027-05-16T16:30:00+08:00').getTime();
+
+      function pad(value) {
+        return String(value).padStart(2, '0');
+      }
+
+      function updateCountdown() {
+        var diff = Math.max(0, WEDDING_TIME - Date.now());
+        var days = Math.floor(diff / 86400000);
+        var hours = Math.floor((diff % 86400000) / 3600000);
+        var minutes = Math.floor((diff % 3600000) / 60000);
+        var seconds = Math.floor((diff % 60000) / 1000);
+
+        document.getElementById('days').textContent = pad(days);
+        document.getElementById('hours').textContent = pad(hours);
+        document.getElementById('minutes').textContent = pad(minutes);
+        document.getElementById('seconds').textContent = pad(seconds);
+
+        if (diff === 0) {
+          document.querySelector('.count-note').textContent = '婚礼已经开始，感谢你的见证。';
+        }
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      var revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealEls.forEach(function (el) { observer.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('in'); });
+      }
+
+      var scrollButton = document.querySelector('[data-scroll-to="invitation"]');
+      scrollButton.addEventListener('click', function () {
+        document.getElementById('invitation').scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      });
+
+      var toastEl = document.getElementById('toast');
+      var toastTimer = null;
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('show');
+        }, 2200);
+      }
+
+      var copyButton = document.getElementById('copy-address');
+      copyButton.addEventListener('click', async function () {
+        var address = '浙江省杭州市西湖区 · 示例婚礼场地';
+        try {
+          await navigator.clipboard.writeText(address);
+          showToast('地址已复制');
+        } catch (error) {
+          showToast('请长按地址手动复制');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
